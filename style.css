@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@400;700&display=swap');
+
+body {
+    background-color: #000;
+    color: #ffeb3b; /* A nice shade of yellow */
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    padding: 2em 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 3em;
+    margin: 0;
+    text-shadow: 0 0 10px #ffeb3b, 0 0 20px #ffeb3b, 0 0 30px #ffeb3b;
+    transition: text-shadow 0.3s ease-in-out;
+}
+
+h1:hover {
+    text-shadow: 0 0 15px #ffeb3b, 0 0 25px #ffeb3b, 0 0 35px #ffeb3b;
+}
+
+main {
+    padding: 2em;
+}
+
+#projects {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.project {
+    background-color: #111;
+    border: 1px solid #ffeb3b;
+    padding: 1.5em;
+    margin-bottom: 2em;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(255, 235, 59, 0.2);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(255, 235, 59, 0.4);
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5em 1em;
+    background-color: #ffeb3b;
+    color: #000;
+    border-radius: 3px;
+    transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+}
+
+a:hover {
+    background-color: #000;
+    color: #ffeb3b;
+    border: 1px solid #ffeb3b;
+}
+
+footer {
+    padding: 2em 0;
+    margin-top: 2em;
+    border-top: 1px solid #333;
+}
+
+footer a {
+    background-color: transparent;
+    color: #ffeb3b;
+    padding: 0;
+    border-radius: 0;
+    border: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+}
